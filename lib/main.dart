@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:project_level_1/login.dart';
+import 'package:project_level_1/sign_up.dart';
 import 'package:project_level_1/splash.dart';
 
 void main() {
@@ -12,8 +14,12 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-     debugShowCheckedModeBanner: false,
-     
+      debugShowCheckedModeBanner: false,
+      routes: {
+        "/signup": (context) => Signup(),
+        "/login": (context) => Login(),
+      
+      },
       home: Splash(),
     );
   }
